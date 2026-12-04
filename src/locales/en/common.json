@@ -3,5 +3,63 @@
     "name": "LMPS",
     "fullName": "Local Multilingual Photo Search",
     "tagline": "Search a folder of your photos by describing them, in your own language. Everything runs in your browser."
+  },
+  "load": {
+    "lead": "Search a folder of your photos by describing them, in your own language.",
+    "downloading": "Downloading the search model",
+    "preparing": "Getting the search model ready",
+    "megabytes": "{{loaded}} / {{total}} MB",
+    "once": "This happens once. The model stays in your browser, so next time LMPS opens right away. Your photos never leave this device.",
+    "useSmall": "Use the smaller English-only model instead ({{size}} MB)",
+    "failed": "The search model couldn't be loaded. Check your connection and try again.",
+    "retry": "Try again"
+  },
+  "pick": {
+    "lead": "Pick a folder and LMPS makes the photos in it searchable. Nothing is uploaded.",
+    "choose": "Choose a folder",
+    "noMemory": "LMPS doesn't remember your folder or the scan. You choose the folder each time you visit, and everything is cleared when you close the tab.",
+    "empty": "No photos LMPS can open were found in {{name}}."
+  },
+  "main": {
+    "photoCount_one": "{{count}} photo",
+    "photoCount_other": "{{count}} photos",
+    "change": "Change",
+    "settings": "Settings",
+    "searchLabel": "Search your photos",
+    "placeholderMultilingual": "Describe a photo in any language, for example: a red bus in the rain",
+    "placeholderSmall": "Describe a photo in English, for example: a red bus in the rain",
+    "scanning": "{{done}} of {{total}} photos scanned. Results update as scanning continues.",
+    "minutesLeft_one": "About {{count}} minute left.",
+    "minutesLeft_other": "About {{count}} minutes left.",
+    "underMinute": "Less than a minute left.",
+    "scanned_one": "{{count}} photo scanned.",
+    "scanned_other": "{{count}} photos scanned.",
+    "unreadable_one": "{{count}} file couldn't be opened.",
+    "unreadable_other": "{{count}} files couldn't be opened.",
+    "heic_one": "{{count}} HEIC photo skipped: LMPS can't read this format yet.",
+    "heic_other": "{{count}} HEIC photos skipped: LMPS can't read this format yet.",
+    "waiting": "Results appear as soon as the first photos are scanned.",
+    "hint": "Type what you're looking for. The best matches come first."
+  },
+  "viewer": {
+    "close": "Close",
+    "position": "{{n}} of {{total}}",
+    "previous": "Previous photo",
+    "next": "Next photo"
+  },
+  "settings": {
+    "title": "Settings",
+    "model": "Search model",
+    "multilingual": "Multilingual · {{size}} MB",
+    "multilingualNote": "Understands searches in many languages.",
+    "small": "Small · {{size}} MB",
+    "smallNote": "English only. Downloads faster.",
+    "changeNote": "Changing the model downloads it once and scans your folder again.",
+    "privacy": "Privacy",
+    "privacyNote": "Nothing is saved between visits: not your folder, not the scan. Only the model stays in your browser.",
+    "done": "Done"
+  },
+  "error": {
+    "generic": "Something went wrong: {{message}}"
   }
 }

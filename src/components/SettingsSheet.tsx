@@ -21,6 +21,7 @@ export default function SettingsSheet({ current, onClose }: { current: ModelId; 
       <span className="radio" aria-hidden="true" />
       <span>
         <b>{title}</b>
+        <span className="model-name">{MODELS[id].name}</span>
         <span>{note}</span>
       </span>
     </label>

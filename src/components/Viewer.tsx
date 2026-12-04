@@ -34,7 +34,17 @@ export default function Viewer({ photos, results, at, onMove, onClose }: Props) 
 
   const name = photo.path.split('/').pop()
   return (
-    <div className="viewer" role="dialog" aria-modal="true" aria-label={name}>
+    <div
+      className="viewer"
+      role="dialog"
+      aria-modal="true"
+      aria-label={name}
+      onClick={(e) => {
+        // A click anywhere except the photo and the controls closes the viewer.
+        const target = e.target as HTMLElement
+        if (!target.closest('img, button')) onClose()
+      }}
+    >
       <div className="bar">
         <button ref={closeButton} type="button" className="btn" onClick={onClose}>
           {t('viewer.close')}

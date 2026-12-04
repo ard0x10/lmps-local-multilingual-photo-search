@@ -59,7 +59,10 @@ export default function SearchScreen({ engine, model, folder, scan, error, onFol
   return (
     <div className="app">
       <header className="topbar">
-        <span className="wm">{t('app.name')}</span>
+        <span className="brand">
+          <span className="wm">{t('app.name')}</span>
+          <span className="wm-full">{t('app.fullName')}</span>
+        </span>
         <span className="chip">
           <span>
             {folder.name} · {t('main.photoCount', { count: folder.photos.length })}
@@ -70,9 +73,9 @@ export default function SearchScreen({ engine, model, folder, scan, error, onFol
         </span>
         <span className="spacer" />
         <button type="button" className="icon-btn" aria-label={t('main.settings')} title={t('main.settings')} onClick={() => setSettingsOpen(true)}>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-            <circle cx="12" cy="12" r="3" />
-            <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" />
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true">
+            <path d="M19.56 10.07L22.38 10.43L22.38 13.57L19.56 13.93A7.8 7.8 0 0 1 18.71 15.98L20.45 18.23L18.23 20.45L15.98 18.71A7.8 7.8 0 0 1 13.93 19.56L13.57 22.38L10.43 22.38L10.07 19.56A7.8 7.8 0 0 1 8.02 18.71L5.77 20.45L3.55 18.23L5.29 15.98A7.8 7.8 0 0 1 4.44 13.93L1.62 13.57L1.62 10.43L4.44 10.07A7.8 7.8 0 0 1 5.29 8.02L3.55 5.77L5.77 3.55L8.02 5.29A7.8 7.8 0 0 1 10.07 4.44L10.43 1.62L13.57 1.62L13.93 4.44A7.8 7.8 0 0 1 15.98 5.29L18.23 3.55L20.45 5.77L18.71 8.02A7.8 7.8 0 0 1 19.56 10.07Z" />
+            <circle cx="12" cy="12" r="3.2" />
           </svg>
         </button>
       </header>

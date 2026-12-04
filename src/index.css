@@ -11,6 +11,10 @@
   --accent-fg: #ffffff;
   --accent-soft: #e3ecec;
   --link: #2f5d62;
+  /* One small scale for every corner. Radio dots stay round: that shape means "pick one". */
+  --radius-s: 2px;
+  --radius: 4px;
+  --radius-l: 6px;
 }
 
 * {
@@ -71,7 +75,7 @@ button {
 .progress {
   height: 8px;
   background: var(--line);
-  border-radius: 999px;
+  border-radius: var(--radius-s);
   overflow: hidden;
 }
 
@@ -79,7 +83,7 @@ button {
   display: block;
   height: 100%;
   background: var(--accent);
-  border-radius: 999px;
+  border-radius: var(--radius-s);
   transition: width 0.2s linear;
 }
 
@@ -115,7 +119,7 @@ button {
   gap: 8px;
   border: 1px solid var(--line);
   background: var(--surface);
-  border-radius: 10px;
+  border-radius: var(--radius);
   padding: 8px 14px;
   font-size: 14px;
   cursor: pointer;
@@ -147,9 +151,24 @@ button {
   z-index: 2;
 }
 
+.brand {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 8px;
+  flex: none;
+}
+
 .topbar .wm {
   font-weight: 700;
+  font-size: 18px;
+  line-height: 1;
   letter-spacing: 0.04em;
+}
+
+.wm-full {
+  font-size: 12px;
+  line-height: 1;
+  color: var(--muted);
 }
 
 .chip {
@@ -160,7 +179,7 @@ button {
   font-size: 13px;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--radius);
   padding: 4px 6px 4px 12px;
 }
 
@@ -173,7 +192,7 @@ button {
 .chip .btn {
   padding: 2px 10px;
   font-size: 12px;
-  border-radius: 999px;
+  border-radius: var(--radius-s);
 }
 
 .spacer {
@@ -182,9 +201,9 @@ button {
 
 .icon-btn {
   flex: none;
-  width: 34px;
-  height: 34px;
-  border-radius: 10px;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius);
   border: 1px solid var(--line);
   background: var(--surface);
   display: grid;
@@ -202,7 +221,7 @@ button {
   gap: 10px;
   background: var(--surface);
   border: 1.5px solid var(--accent);
-  border-radius: 12px;
+  border-radius: var(--radius);
   padding: 12px 14px;
   color: var(--muted);
 }
@@ -258,7 +277,7 @@ button {
   padding: 0;
   border: 0;
   background: var(--line);
-  border-radius: 8px;
+  border-radius: var(--radius-s);
   overflow: hidden;
   aspect-ratio: 4 / 3;
   cursor: zoom-in;
@@ -315,7 +334,7 @@ button {
 .viewer .img img {
   max-width: 100%;
   max-height: 100%;
-  border-radius: 4px;
+  border-radius: 0;
 }
 
 .viewer .nav {
@@ -324,7 +343,7 @@ button {
   transform: translateY(-50%);
   width: 40px;
   height: 40px;
-  border-radius: 50%;
+  border-radius: var(--radius);
   border: 0;
   background: #262924;
   color: #e8e9e4;
@@ -370,7 +389,7 @@ button {
   width: 100%;
   max-width: 480px;
   background: var(--surface);
-  border-radius: 16px;
+  border-radius: var(--radius-l);
   padding: 22px 24px;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
 }
@@ -404,7 +423,7 @@ button {
   gap: 12px;
   align-items: flex-start;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: var(--radius);
   padding: 12px 14px;
   margin-bottom: 8px;
   cursor: pointer;
@@ -455,8 +474,15 @@ button {
 }
 
 .option span span {
+  display: block;
   font-size: 13px;
   color: var(--muted);
+}
+
+.option .model-name {
+  font-size: 12px;
+  font-family: ui-monospace, monospace;
+  color: var(--fg);
 }
 
 .sheet .foot {

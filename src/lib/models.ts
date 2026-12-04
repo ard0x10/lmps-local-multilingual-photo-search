@@ -9,6 +9,8 @@ export interface ModelFile {
 
 export interface ModelSpec {
   id: ModelId
+  /** The model's own published name, shown in settings. Not translated. */
+  name: string
   repo: string
   /** Files are fetched from this exact commit, so an upstream change cannot alter the app. */
   revision: string
@@ -27,6 +29,7 @@ export interface ModelSpec {
 export const MODELS: Record<ModelId, ModelSpec> = {
   multilingual: {
     id: 'multilingual',
+    name: 'SigLIP base multilingual',
     repo: 'pulsejet/siglip-base-patch16-256-multilingual-onnx',
     revision: '443f7a60fb4cd33e220fcf9e6a9a1fdc948e8d82',
     family: 'siglip',
@@ -46,6 +49,7 @@ export const MODELS: Record<ModelId, ModelSpec> = {
   },
   small: {
     id: 'small',
+    name: 'CLIP ViT-B/32',
     repo: 'Xenova/clip-vit-base-patch32',
     revision: '6b7c523703ae26e39be4b03774966f8571c7f523',
     family: 'clip',

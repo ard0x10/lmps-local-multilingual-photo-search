@@ -1,0 +1,7 @@
+{
+  "app": {
+    "name": "LMPS",
+    "fullName": "Local Multilingual Photo Search",
+    "tagline": "Search a folder of your photos by describing them, in your own language. Everything runs in your browser."
+  }
+}

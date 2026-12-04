@@ -5,6 +5,8 @@ describing what is in them, in your own language: "kırmızı otobüs", "a dog o
 the beach", "Schnee in den Bergen". The search model runs in your browser, so
 the photos never leave your computer.
 
+**Try it: [lmps-local-multilingual-photo-searc.vercel.app](https://lmps-local-multilingual-photo-searc.vercel.app)**
+
 ![Searching a folder of 36 photos for "red and white lighthouse": the three lighthouse photos come first.](docs/screenshots/3-search.png)
 
 ## How it works

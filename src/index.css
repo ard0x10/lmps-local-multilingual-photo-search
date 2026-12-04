@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   font-family: system-ui, sans-serif;
   line-height: 1.5;
   --bg: #f4f3ef;
@@ -11,20 +11,6 @@
   --accent-fg: #ffffff;
   --accent-soft: #e3ecec;
   --link: #2f5d62;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #161815;
-    --surface: #1f221e;
-    --fg: #e8e9e4;
-    --muted: #a3a89f;
-    --line: #353932;
-    --accent: #6fa3a8;
-    --accent-fg: #0f1312;
-    --accent-soft: #23302f;
-    --link: #8cc0c5;
-  }
 }
 
 * {

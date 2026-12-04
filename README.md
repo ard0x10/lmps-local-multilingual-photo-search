@@ -5,7 +5,11 @@ describing what is in them, in your own language: "kırmızı otobüs", "a dog o
 the beach", "Schnee in den Bergen". The search model runs in your browser, so
 the photos never leave your computer.
 
+![Searching a folder of 36 photos for "kırmızı beyaz deniz feneri" (Turkish for "red and white lighthouse"): the three lighthouse photos come first.](docs/screenshots/3-search.png)
+
 ## How it works
+
+![Each photo and the search are turned into 768 numbers by the same model; the photos whose numbers are closest to the search come first.](docs/screenshots/how-it-works.png)
 
 1. **The model downloads once.** The first visit downloads the search model and
    the browser keeps it, so later visits start without downloading.
@@ -19,6 +23,12 @@ the photos never leave your computer.
 
 You can search while the folder is still being scanned. Results come from the
 photos scanned so far and update as more are added.
+
+| First visit | Choosing a folder |
+| --- | --- |
+| ![The search model downloading, with a link to the smaller English-only model.](docs/screenshots/1-download.png) | ![The folder screen, before any photos are chosen.](docs/screenshots/2-choose-folder.png) |
+| **Opening a result** | **Settings** |
+| ![A result opened full size, with arrows to the previous and next result.](docs/screenshots/4-viewer.png) | ![Settings, where the search model is chosen.](docs/screenshots/5-settings.png) |
 
 ## Two models
 
@@ -74,6 +84,9 @@ with the Content Security Policy.
   models in the browser.
 - [React](https://react.dev) (MIT) and [i18next](https://www.i18next.com) (MIT)
   for the interface.
+- The sample photos in the screenshots are public domain (CC0) photos from
+  Wikimedia Commons, listed with their authors in
+  [docs/screenshots/PHOTOS.md](docs/screenshots/PHOTOS.md).
 
 ## License
 
